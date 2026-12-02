@@ -1,0 +1,269 @@
+{% extends "@components/base/base.twig" %} {% set title = "07.0_break" %} {%
+block main %}
+<section class="match-header">
+  <div class="container position-relative">
+    <a href="#" class="match-header__back">
+      {% include "@images/arrow-left.svg" %} Zpět na detail utkání
+    </a>
+
+    <div class="match-header__meta">
+      <div class="text-bold-11 text-white">Maxa NBL</div>
+      <span> | </span>
+      <div class="text-13 text-slate-300">
+        <div class="d-sm-inline d-none">Základní část,</div>
+        18. kolo
+      </div>
+      <span> | </span>
+      <div class="text-13 text-slate-300">
+        So 24. 10.
+        <div class="d-sm-inline d-none">2026,</div>
+        18:00
+      </div>
+      <span> | </span>
+      <div class="text-13 text-slate-300">Královka</div>
+    </div>
+
+    <div class="match-header__scoreboard">
+      <div class="match-header__team">
+        <img
+          src="images/ico/slavia.svg"
+          alt="SK Slavia Praha"
+          class="match-header__logo"
+        />
+        <h2 class="match-header__team-name">
+          <div class="d-md-block d-none">SK Slavia Praha</div>
+          <div class="d-md-none d-block">Slavia</div>
+        </h2>
+        <div class="match-header__timeouts">
+          <span></span>
+        </div>
+      </div>
+
+      <div class="match-header__score">
+        <div class="match-header__live">
+          <span class="match-header__live-dot"></span>
+          PRODLOUŽENÍ
+        </div>
+
+        <div class="match-header__period">
+          <span>1. prodloužení</span>
+          <strong>04:12</strong>
+        </div>
+
+        <div class="match-header__numbers">
+          <span>92</span>
+          <span class="text-slate-300">:</span>
+          <span>90</span>
+        </div>
+      </div>
+
+      <div class="match-header__team">
+        <img
+          src="images/ico/opava.svg"
+          alt="BK Opava"
+          class="match-header__logo"
+        />
+        <h2 class="match-header__team-name">
+          <div class="d-md-block d-none">BK Opava</div>
+          <div class="d-md-none d-block">Opava</div>
+        </h2>
+        <div class="d-md-block d-none"></div>
+        <div class="match-header__timeouts">
+          <span class="is-active"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-header__tables">
+      <div class="match-header__table">
+        <h3 class="match-header__table-title">Skóre po čtvrtinách</h3>
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th></th>
+                <th>1</th>
+                <th>2</th>
+                <th>3</th>
+                <th>4</th>
+                <th>P</th>
+                <th>Celkem</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th class="match-header__home">SLA</th>
+                <td>22</td>
+                <td>19</td>
+                <td>25</td>
+                <td>21</td>
+                <td class="is-current">27</td>
+                <td><strong>92</strong></td>
+              </tr>
+              <tr>
+                <th class="match-header__away">OPA</th>
+                <td>18</td>
+                <td>21</td>
+                <td>25</td>
+                <td>21</td>
+                <td class="is-current">27</td>
+                <td><strong>90</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="match-header__table">
+        <h3 class="match-header__table-title">Týmové fouly</h3>
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th></th>
+                <th>1</th>
+                <th>2</th>
+                <th>3</th>
+                <th>4</th>
+                <th>P</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="match-header__home">SLA</td>
+                <td>5</td>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
+                <td class="is-current">2</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td class="match-header__away">OPA</td>
+                <td>6</td>
+                <td>7</td>
+                <td>2</td>
+                <td>3</td>
+                <td class="is-current">1</td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<nav class="match-tabs" aria-label="Navigace zápasu">
+  <div class="container">
+    <div class="match-tabs__inner">
+      <a href="#" class="match-tabs__link"> Přehled </a>
+
+      <a href="#" class="match-tabs__link is-active" aria-current="page">
+        {% include "@images/live-dot.svg" %} Live průběh
+      </a>
+
+      <a href="#" class="match-tabs__link"> Statistiky </a>
+    </div>
+  </div>
+</nav>
+
+<section class="match-timeline">
+  <div class="container">
+    <div class="match-stream match-stream--compact">
+      <div class="match-stream__actions">
+        <a href="#" target="_blank" class="match-stream__link">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M5 3L13 8L5 13V3Z" fill="currentColor" />
+          </svg>
+
+          Sledovat přenos
+        </a>
+
+        <a href="#" target="_blank" class="match-stream__link">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <rect
+              x="4"
+              y="1.5"
+              width="8"
+              height="13"
+              rx="1.5"
+              stroke="currentColor"
+              stroke-width="1.5"
+            />
+            <path
+              d="M7 12H9"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
+          </svg>
+
+          Otevřít v aplikaci
+        </a>
+      </div>
+    </div>
+    <div class="match-timeline__events py-md-6 px-lg-6">
+      <h2 class="h4 mb-4">Live průběh</h2>
+
+      <div class="timeline-event timeline-event--away timeline-event--points">
+        <div class="timeline-event__time">00:04</div>
+
+        <div class="timeline-event__badge">+2</div>
+
+        <div class="timeline-event__body">
+          <div class="timeline-event__player">
+            <span class="timeline-event__number">#8</span>
+            <span class="timeline-event__name">Adam Horák</span>
+          </div>
+          <div class="timeline-event__description">Trefa za 2 body</div>
+        </div>
+
+        <div class="timeline-event__score">41<span>:</span><span>39</span></div>
+      </div>
+
+      <!-- Q2 EXAMPLE -->
+      <div
+        class="timeline-event timeline-event--home timeline-event--points"
+        data-quarter="2"
+      >
+        <div class="timeline-event__time">08:14</div>
+
+        <div class="timeline-event__badge">+2</div>
+
+        <div class="timeline-event__body">
+          <div class="timeline-event__player">
+            <span class="timeline-event__number">#23</span>
+            <span class="timeline-event__name">Martin Kučera</span>
+          </div>
+          <div class="timeline-event__description">Trefa za 2 body</div>
+        </div>
+
+        <div class="timeline-event__score">32<span>:</span><span>27</span></div>
+      </div>
+      <div class="timeline-event timeline-event--away">
+        <div class="timeline-event__time">04:51</div>
+
+        <div class="timeline-event__badge">
+          {% include "@images/whistle.svg" %}
+        </div>
+
+        <div class="timeline-event__body">
+          <div class="timeline-event__player">
+            <span class="timeline-event__number">#33</span>
+            <span class="timeline-event__name">Jan Pokorný</span>
+          </div>
+          <div class="timeline-event__description">
+            Trestný hod – neúspěšný (2/2)
+          </div>
+        </div>
+
+        <div class="timeline-event__score">57<span>:</span><span>55</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
