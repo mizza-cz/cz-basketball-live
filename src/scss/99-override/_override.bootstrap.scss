@@ -39,6 +39,9 @@
 .bg-white {
   background-color: var(--color-white) !important;
 }
+.bg-warning {
+  background: var(--color-warning) !important;
+}
 .font-secondary {
   font-family: var(--font-secondary) !important;
 }
@@ -57,6 +60,10 @@
 }
 .text-slate-400 {
   color: var(--color-slate-400) !important;
+}
+.text-ink {
+  color: var(--color-ink) !important;
+  fill: var(--color-ink) !important;
 }
 .text-white {
   color: var(--color-white) !important;
