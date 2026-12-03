@@ -1,2 +1,488 @@
 {% extends "@components/base/base.twig" %} {% set title = "01.0_homepage" %} {%
-block main %} Hello, World! {% endblock %}
+block main %}
+
+<section class="homepage-match">
+  <div class="container">
+    <div class="homepage-match__breadcrumb d-md-none">
+      <a href="#">Soutěže</a>
+      <span>/</span>
+      <span>Maxa NBL</span>
+    </div>
+
+    <div class="homepage-match__card">
+      <div class="homepage-match__meta">
+        <strong>Maxa NBL</strong>
+        <span class="homepage-match__divider"></span>
+        <span class="d-md-none">18. kolo</span>
+        <span class="d-none d-md-inline"> Základní část, 18. kolo </span>
+        <span class="homepage-match__divider d-none d-md-block"></span>
+        <span class="d-none d-md-inline"> So 24. 10. 2026, 18:00 </span>
+        <span class="homepage-match__divider d-none d-md-block"></span>
+        <span class="d-none d-md-inline">Královka</span>
+      </div>
+
+      <div class="homepage-match__scoreboard">
+        <div class="homepage-match__team">
+          <img
+            src="images/ico/slavia.svg"
+            alt="SK Slavia Praha"
+            width="72"
+            height="72"
+          />
+          <h2>
+            <span class="d-none d-md-block">SK Slavia Praha</span>
+            <span class="d-md-none">Slavia</span>
+          </h2>
+        </div>
+
+        <div class="homepage-match__result">
+          <div class="homepage-match__live">
+            <span></span>
+            Live
+          </div>
+
+          <div class="homepage-match__score">
+            <span>63</span>
+            <span>:</span>
+            <span>58</span>
+          </div>
+
+          <div class="homepage-match__period">
+            <span>Q3</span>
+            <strong>04:12</strong>
+          </div>
+        </div>
+
+        <div class="homepage-match__team">
+          <img
+            src="images/ico/opava.svg"
+            alt="BK Opava"
+            width="72"
+            height="72"
+          />
+          <h2>BK Opava</h2>
+        </div>
+      </div>
+
+      <div class="homepage-match__actions">
+        <a href="02.0_live-progress.html" class="homepage-match__live-link">
+          <span class="homepage-match__live-dot"></span>
+          <strong>Live zápis</strong>
+          <span>Q3 04:12</span>
+
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path
+              d="M6 3L11 8L6 13"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </a>
+
+        <div class="match-stream match-stream--compact d-none d-md-flex">
+          <div class="match-stream__actions">
+            <a href="#" class="match-stream__link">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M5 3L13 8L5 13V3Z" fill="currentColor" />
+              </svg>
+              Sledovat přenos
+            </a>
+
+            <a href="#" class="match-stream__link">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <rect
+                  x="4"
+                  y="1.5"
+                  width="8"
+                  height="13"
+                  rx="1.5"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M7 12H9"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+              Otevřít v aplikaci
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="homepage-match__details d-md-none">
+      <div class="homepage-match__details-row">
+        <span>Soutěž</span>
+        <strong>Maxa NBL</strong>
+      </div>
+
+      <div class="homepage-match__details-row">
+        <span>Fáze</span>
+        <strong>Základní část, 18. kolo</strong>
+      </div>
+
+      <div class="homepage-match__details-row">
+        <span>Datum</span>
+        <strong>So 24. 10. 2026, 18:00</strong>
+      </div>
+
+      <div class="homepage-match__details-row">
+        <span>Místo</span>
+        <strong>Královka</strong>
+      </div>
+
+      <div class="homepage-match__details-row">
+        <span>Rozhodčí</span>
+        <strong>Hruša, Vyklický, Konečný</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="homepage-content d-none d-md-block">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-9 homepage-content__main">
+        <!-- ZÁPASOVÉ STATISTIKY -->
+        <div class="team-statistics homepage-content__statistics">
+          <h2 class="h4 team-statistics__title">Zápasové statistiky</h2>
+
+          <div class="team-statistics__card">
+            <div class="team-statistics__teams">
+              <div class="team-statistics__team">
+                <img src="images/ico/slavia.svg" alt="" />
+                <span class="team-statistics__team-name">SLA</span>
+                <span class="team-statistics__tag team-statistics__tag--home">
+                  D
+                </span>
+              </div>
+
+              <div class="team-statistics__team">
+                <span class="team-statistics__tag team-statistics__tag--away">
+                  H
+                </span>
+                <span class="team-statistics__team-name">OPA</span>
+                <img src="images/ico/opava.svg" alt="" />
+              </div>
+            </div>
+
+            <div class="team-statistics__list">
+              <div
+                class="team-statistics__item"
+                style="--home-width: 25%; --away-width: 25%"
+              >
+                <div class="team-statistics__values">
+                  <strong>63</strong>
+                  <span>Body</span>
+                  <strong>58</strong>
+                </div>
+                <div class="team-statistics__progress">
+                  <span
+                    class="team-statistics__bar team-statistics__bar--home"
+                  ></span>
+                  <span
+                    class="team-statistics__bar team-statistics__bar--away"
+                  ></span>
+                </div>
+              </div>
+
+              <div
+                class="team-statistics__item"
+                style="--home-width: 22.5%; --away-width: 27.5%"
+              >
+                <div class="team-statistics__values">
+                  <strong>15</strong>
+                  <span>Střely za 2</span>
+                  <strong>17</strong>
+                </div>
+                <div class="team-statistics__progress">
+                  <span
+                    class="team-statistics__bar team-statistics__bar--home"
+                  ></span>
+                  <span
+                    class="team-statistics__bar team-statistics__bar--away"
+                  ></span>
+                </div>
+              </div>
+
+              <div
+                class="team-statistics__item"
+                style="--home-width: 30%; --away-width: 20%"
+              >
+                <div class="team-statistics__values">
+                  <strong>8</strong>
+                  <span>Střely za 3</span>
+                  <strong>5</strong>
+                </div>
+                <div class="team-statistics__progress">
+                  <span
+                    class="team-statistics__bar team-statistics__bar--home"
+                  ></span>
+                  <span
+                    class="team-statistics__bar team-statistics__bar--away"
+                  ></span>
+                </div>
+              </div>
+
+              <div
+                class="team-statistics__item"
+                style="--home-width: 32.5%; --away-width: 37.5%"
+              >
+                <div class="team-statistics__values">
+                  <div class="team-statistics__value">
+                    <strong>64 %</strong>
+                    <small>9/14</small>
+                  </div>
+                  <span>Trestné hody</span>
+                  <div class="team-statistics__value">
+                    <small>9/12</small>
+                    <strong>75 %</strong>
+                  </div>
+                </div>
+                <div class="team-statistics__progress">
+                  <span
+                    class="team-statistics__bar team-statistics__bar--home"
+                  ></span>
+                  <span
+                    class="team-statistics__bar team-statistics__bar--away"
+                  ></span>
+                </div>
+              </div>
+
+              <div
+                class="team-statistics__item"
+                style="--home-width: 22.5%; --away-width: 27.5%"
+              >
+                <div class="team-statistics__values">
+                  <strong>14</strong>
+                  <span>Fauly</span>
+                  <strong>17</strong>
+                </div>
+                <div class="team-statistics__progress">
+                  <span
+                    class="team-statistics__bar team-statistics__bar--home"
+                  ></span>
+                  <span
+                    class="team-statistics__bar team-statistics__bar--away"
+                  ></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TÝMOVÍ LÍDŘI -->
+        <div class="match-leaders homepage-content__leaders">
+          <h2 class="h4 match-leaders__title">Týmoví lídři</h2>
+
+          <div class="row g-5">
+            <div class="col-sm-6">
+              <div class="match-leaders__card match-leaders__card--home">
+                <div class="homepage-content__leaders-header">
+                  <img
+                    src="images/ico/slavia.svg"
+                    alt=""
+                    width="32"
+                    height="32"
+                  />
+                  <strong>SK Slavia Praha</strong>
+                  <span class="team-statistics__tag team-statistics__tag--home">
+                    D
+                  </span>
+                </div>
+
+                <div class="match-leaders__list">
+                  <a href="#" class="match-leaders__item">
+                    <span class="homepage-content__player-number">7</span>
+                    <div class="match-leaders__body">
+                      <span class="match-leaders__name">Ondřej Svoboda</span>
+                      <span class="match-leaders__description">
+                        3B 3/6 · TH 3/4
+                      </span>
+                    </div>
+                    <div class="match-leaders__value">
+                      <strong>16</strong><span>b</span>
+                    </div>
+                  </a>
+
+                  <a href="#" class="match-leaders__item">
+                    <span class="homepage-content__player-number">23</span>
+                    <div class="match-leaders__body">
+                      <span class="match-leaders__name">Martin Kučera</span>
+                      <span class="match-leaders__description">
+                        2B 4/7 · TH 4/5
+                      </span>
+                    </div>
+                    <div class="match-leaders__value">
+                      <strong>12</strong><span>b</span>
+                    </div>
+                  </a>
+
+                  <a href="#" class="match-leaders__item">
+                    <span class="homepage-content__player-number">3</span>
+                    <div class="match-leaders__body">
+                      <span class="match-leaders__name">Jakub Novotný</span>
+                      <span class="match-leaders__description">3B 3/5</span>
+                    </div>
+                    <div class="match-leaders__value">
+                      <strong>9</strong><span>b</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-sm-6">
+              <div class="match-leaders__card match-leaders__card--away">
+                <div class="homepage-content__leaders-header">
+                  <img
+                    src="images/ico/opava.svg"
+                    alt=""
+                    width="32"
+                    height="32"
+                  />
+                  <strong>BK Opava</strong>
+                  <span class="team-statistics__tag team-statistics__tag--away">
+                    H
+                  </span>
+                </div>
+
+                <div class="match-leaders__list">
+                  <a href="#" class="match-leaders__item">
+                    <span class="homepage-content__player-number">8</span>
+                    <div class="match-leaders__body">
+                      <span class="match-leaders__name">Adam Horák</span>
+                      <span class="match-leaders__description">
+                        3B 3/7 · TH 3/3
+                      </span>
+                    </div>
+                    <div class="match-leaders__value">
+                      <strong>18</strong><span>b</span>
+                    </div>
+                  </a>
+
+                  <a href="#" class="match-leaders__item">
+                    <span class="homepage-content__player-number">5</span>
+                    <div class="match-leaders__body">
+                      <span class="match-leaders__name">Filip Veselý</span>
+                      <span class="match-leaders__description">
+                        2B 4/8 · 3B 1/2
+                      </span>
+                    </div>
+                    <div class="match-leaders__value">
+                      <strong>11</strong><span>b</span>
+                    </div>
+                  </a>
+
+                  <a href="#" class="match-leaders__item">
+                    <span class="homepage-content__player-number">33</span>
+                    <div class="match-leaders__body">
+                      <span class="match-leaders__name">Jan Pokorný</span>
+                      <span class="match-leaders__description">
+                        2B 4/6 · TH 2/3
+                      </span>
+                    </div>
+                    <div class="match-leaders__value">
+                      <strong>10</strong><span>b</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PŘED ZÁPASEM -->
+        <div class="homepage-content__preview">
+          <h2 class="h4 homepage-content__title">Před zápasem</h2>
+
+          <div class="homepage-content__preview-card">
+            <h3 class="h3 mb-3">Slavia hostí Opavu v duelu o čelo tabulky</h3>
+
+            <p class="text-18 text-ink">
+              Lídr Maxa NBL vyhrál posledních šest domácích zápasů. Opava
+              přijíždí po výhře nad Pardubicemi a s nejlepší střelbou za tři
+              body v soutěži.
+            </p>
+
+            <p class="text-slate-600 text-15 mt-3">
+              Předchozí vzájemný zápas vyhrála Slavia 81:74.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- REKLAMA -->
+      <aside class="col-lg-3 homepage-content__aside">
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="match-timeline__banner"
+        >
+          <img
+            src="images/content/pub-aside.png"
+            alt="Reklama"
+            width="300"
+            height="600"
+            loading="lazy"
+          />
+        </a>
+      </aside>
+    </div>
+
+    <!-- SOUVISEJÍCÍ ČLÁNKY -->
+    <div class="homepage-articles">
+      <h2 class="h4 homepage-content__title">Související články</h2>
+
+      <div class="row g-5">
+        <div class="col-md-3">
+          <a href="#" class="homepage-articles__card">
+            <img src="images/content/post.png" alt="" loading="lazy" />
+            <div class="homepage-articles__body">
+              <h3>Svoboda: Proti Opavě rozhodne obrana</h3>
+              <time datetime="2026-10-22">22. 10. 2026</time>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-3">
+          <a href="#" class="homepage-articles__card">
+            <img src="images/content/post.png" alt="" loading="lazy" />
+            <div class="homepage-articles__body">
+              <h3>Opava posílila pod košem</h3>
+              <time datetime="2026-10-21">21. 10. 2026</time>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-3">
+          <a href="#" class="homepage-articles__card">
+            <img src="images/content/post.png" alt="" loading="lazy" />
+            <div class="homepage-articles__body">
+              <h3>Program 18. kola Maxa NBL</h3>
+              <time datetime="2026-10-20">20. 10. 2026</time>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-3">
+          <a href="#" class="homepage-articles__card">
+            <img src="images/content/post.png" alt="" loading="lazy" />
+            <div class="homepage-articles__body">
+              <h3>Slavia prodloužila sérii výher</h3>
+              <time datetime="2026-10-18">18. 10. 2026</time>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
